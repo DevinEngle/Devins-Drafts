@@ -21,7 +21,6 @@ The connector's SQL install script runs during installations and updates to set 
 - The profit center method controls which profit center Counterpoint uses when it posts to an account, so an unintended change could cause Shopify payments and distributions to post to a different general ledger account.
 - The install script now sets the profit center method to Store only when profit centers are in use and the assigned account is a main account. Otherwise, the existing setting is kept.
 - This update does not change settings that were already overwritten. After updating, review the profit center method on the `EC_SHOPIFY` pay code, the related tax authority rule, and your store configuration settings, and correct any that were changed by the v3.01.09 update.
-- Account setup in the install script could also create accounts with placeholder text still in the name, such as `%@PARAM_PAY_IN_ACCT_`. The script now checks the full placeholder, so these accounts are no longer created.
 
 ### Log File Size and Retention Settings Ignored
 
