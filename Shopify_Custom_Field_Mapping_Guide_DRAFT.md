@@ -113,10 +113,7 @@ The namespace and type cannot be changed after a definition is created. If eithe
 3. In Counterpoint, open the Shopify Customer Custom Field Mapping screen and add one row for each field.
 4. Trigger a resync on a customer. The mapped values are overwritten on the next sync.
 
-## Sync behavior
-
-Removing a mapping row stops future updates for that metafield. Values already in Shopify remain as they are.
-
 ## Limitations
 
-The mapping tables send data to metafields only. They do not change native Shopify properties, such as prices, names, tags, or notes.
+- Removing a mapping row stops future updates for that metafield. Values already in Shopify remain as they are.
+- The mapping tables send data to metafields only. They do not change native Shopify properties, such as prices, names, tags, or notes.
