@@ -1,4 +1,5 @@
-# Custom Field Mapping Guide: Items and Customers
+# Shopify Custom Field Mapping Guide
+Updated 1/1/2027
 
 This guide explains how the Shopify Custom Field Mapping tables send Counterpoint data to Shopify. Item mapping and customer mapping use the same design. The configurations of the mapping tables are unique to each client.
 
