@@ -18,12 +18,12 @@ Counterpoint is the source of truth. On each sync, the mapped Shopify metafield 
 
 ## Items and customers at a glance
 
-| Item | Customer |
-| --- | --- |
-| Source record: IM_ITEM (item record) | Source record: AR_CUST (customer record) |
-| Destination: Shopify product metafields | Destination: Shopify customer metafields |
-| Mapping table: USER_SHOPIFY_CUSTOM_FIELD_MAPPING | Mapping table: USER_SHOPIFY_CUSTOMER_CUSTOM_FIELD_MAPPING |
-| Overwrites the Shopify product value on the next sync | Overwrites the Shopify customer value on each customer sync |
+| --- | Item | Customer |
+| --- | --- | --- |
+| Source record | IM_ITEM (item record) | AR_CUST (customer record) |
+| Destination | Shopify product metafields | Shopify customer metafields |
+| Mapping table | USER_SHOPIFY_CUSTOM_FIELD_MAPPING | USER_SHOPIFY_CUSTOMER_CUSTOM_FIELD_MAPPING |
+| Overwrites |  The Shopify product value on the next sync | The Shopify customer value on each customer sync |
 
 ## Column reference
 
