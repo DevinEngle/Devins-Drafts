@@ -110,7 +110,7 @@ The namespace and type cannot be changed after a definition is created. If eithe
 
 ### Customers
 
-1. Confirm that **Customers Up** is enabled in your Shopify configuration. This setting is off by default for most clients, so it must be turned on before customer mapping can sync. **Consult with Rapid prior to enabling this setting as it can produce unintended consequences.** 
+1. Confirm that **Customers Up** is enabled in your Shopify configuration. This setting is disabled by default, so it must be turned on before customer mapping can sync. **Consult with Rapid prior to enabling this setting as it can produce unintended consequences.** 
 2. Define the customer metafield as described above.
 3. In Counterpoint, open the Shopify Customer Custom Field Mapping screen and add one row for each field.
 4. Trigger a resync on a customer. The mapped values are overwritten on the next sync for **all customers currently in the queue**.
