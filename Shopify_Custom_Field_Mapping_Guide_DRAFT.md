@@ -121,5 +121,5 @@ The namespace and type cannot be changed after a definition is created. If eithe
 
 - Deleting a mapping row stops future updates for that metafield. Values already in Shopify remain as they are.
 - The mapping tables send data to metafields only. They do not change native Shopify properties, such as prices, names, tags, or notes.
-- The metafield type must be single line text in order to accept the data.
+- In order to accept the data, the Shopify metafield type must be single line text.
 - Currently there is no option to write a calculated column query for the Shopify custom mapping tables.
