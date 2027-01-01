@@ -4,17 +4,17 @@ This guide explains how the Shopify Custom Field Mapping tables send Counterpoin
 
 ## Before you begin
 
-WARNING: This guide is a refresher for clients who have been trained on this feature at a technical level.
+WARNING: This guide is intended to be a refresher for clients who have been trained on this feature at a technical level.
 
 An invalid table name, column name, or lookup value in any mapping row can cause all syncing to fail. An incorrect mapping can cause valuable data to be overwritten on Shopify. Check every entry carefully before you save it.
 
-Rapid strongly recommends that a Rapid programmer make these changes. At a minimum, contact Rapid for a consult before adding, changing, or removing any mapping row.
+**Rapid strongly recommends that a Rapid programmer always make these changes.** At a minimum, contact Rapid for a consult before adding, changing, or removing any mapping row.
 
 ## Overview
 
 A custom field mapping tells the connector which Counterpoint value to send to Shopify and which Shopify metafield receives it. These mappings are managed within Counterpoint, in the Shopify Custom Field Mapping screens.
 
-Counterpoint is the source of truth. On each sync, the mapped Shopify metafield is updated with the current Counterpoint value, which overwrites the value already stored in Shopify.
+Counterpoint is the source of truth. On each sync, the mapped Shopify metafield is updated with the current Counterpoint value, which overwrites the value stored in Shopify.
 
 ## Items and customers at a glance
 
@@ -89,7 +89,7 @@ Each row must have its own Shopify Custom Field name. Use a descriptive value wh
 
 A metafield must be defined in Shopify before Counterpoint can sync values to it. This applies to both items and customers.
 
-**IMPORTANT: The type must be Single line text. No other type works with this feature.**
+**IMPORTANT: The metafield type must be Single line text. No other type works with this feature.**
 
 1. In Shopify, go to Settings, then Metafields and metaobjects, and then select Products (for items) or Customers (for customers).
 2. Create a new metafield definition.
@@ -101,19 +101,25 @@ The namespace and type cannot be changed after a definition is created. If eithe
 
 ### Items
 
-1. Confirm that Items Up is enabled in your Shopify configuration. This setting is on by default for all clients.
+1. Confirm that **Items Up** is enabled in your Shopify configuration. This setting is on by default so it almost never needs to be adjusted.
 2. Define the product metafield as described above.
 3. In Counterpoint, open Shopify Custom Field Mapping and add one row for each field.
-4. Trigger a resync on an item. The mapped values are overwritten on the next sync for all items in the queue.
+4. Trigger a resync on an item. The mapped values are overwritten on the next sync for **all items currently in the queue**.
+5. As the connector continues syncing more items, these values will be overwritten.
+6. To perform either a more limited test or to trigger a resync of all items to force a mass update, consult with Rapid.
 
 ### Customers
 
-1. Confirm that Customers Up is enabled in your Shopify configuration. This setting is off by default for most clients, so it must be turned on before customer mapping can sync.
+1. Confirm that **Customers Up** is enabled in your Shopify configuration. This setting is off by default for most clients, so it must be turned on before customer mapping can sync. **Consult with Rapid prior to enabling this setting as it can produce unintended consequences.** 
 2. Define the customer metafield as described above.
 3. In Counterpoint, open the Shopify Customer Custom Field Mapping screen and add one row for each field.
-4. Trigger a resync on a customer. The mapped values are overwritten on the next sync for all customers in the queue.
+4. Trigger a resync on a customer. The mapped values are overwritten on the next sync for **all customers currently in the queue**.
+5. As the connector continues syncing more customers, these values will be overwritten.
+6. To perform either a more limited test or to trigger a resync of all customers to force a mass update, consult with Rapid.
 
 ## Limitations
 
-- Removing a mapping row stops future updates for that metafield. Values already in Shopify remain as they are.
+- Deleting a mapping row stops future updates for that metafield. Values already in Shopify remain as they are.
 - The mapping tables send data to metafields only. They do not change native Shopify properties, such as prices, names, tags, or notes.
+- The metafield type must be single line text in order to accept the data.
+- Currently there is no option to write a calculated column query for the Shopify custom mapping tables.
