@@ -104,14 +104,14 @@ The namespace and type cannot be changed after a definition is created. If eithe
 1. Confirm that Items Up is enabled in your Shopify configuration. This setting is on by default for all clients.
 2. Define the product metafield as described above.
 3. In Counterpoint, open Shopify Custom Field Mapping and add one row for each field.
-4. Trigger a resync on an item. The mapped values are overwritten on the next sync.
+4. Trigger a resync on an item. The mapped values are overwritten on the next sync for all items in the queue.
 
 ### Customers
 
 1. Confirm that Customers Up is enabled in your Shopify configuration. This setting is off by default for most clients, so it must be turned on before customer mapping can sync.
 2. Define the customer metafield as described above.
 3. In Counterpoint, open the Shopify Customer Custom Field Mapping screen and add one row for each field.
-4. Trigger a resync on a customer. The mapped values are overwritten on the next sync.
+4. Trigger a resync on a customer. The mapped values are overwritten on the next sync for all customers in the queue.
 
 ## Limitations
 
