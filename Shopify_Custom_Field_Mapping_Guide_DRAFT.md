@@ -3,7 +3,7 @@ Updated 1/1/2027
 
 This guide explains how the Shopify Custom Field Mapping tables send Counterpoint data to Shopify. Item mapping and customer mapping use the same design. The configurations of the mapping tables are unique to each client.
 
-## Before you begin
+## Before You Begin
 
 WARNING: This guide is intended to be a refresher for clients who have been trained on this feature at a technical level.
 
@@ -11,13 +11,22 @@ An invalid table name, column name, or lookup value in any mapping row can cause
 
 **Rapid strongly recommends that a Rapid programmer always make these changes.** At a minimum, contact Rapid for a consult before adding, changing, or removing any mapping row.
 
+## Quick Links
+
+- [Overview](#overview)
+- [Items and Customers at a Glance](#items-and-customers-at-a-glance)
+- [Column Reference](#column-reference)
+- [Direct and Lookup Mappings](#direct-and-lookup-mappings)
+- [Setup](#setup)
+- [Limitations](#limitations)
+
 ## Overview
 
 A custom field mapping tells the connector which Counterpoint value to send to Shopify and which Shopify metafield receives it. These mappings are managed within Counterpoint, in the Shopify Custom Field Mapping screens.
 
 Counterpoint is the source of truth. On each sync, the mapped Shopify metafield is updated with the current Counterpoint value, which overwrites the value stored in Shopify.
 
-## Items and customers at a glance
+## Items and Customers at a Glance
 
 | --- | Item | Customer |
 | --- | --- | --- |
@@ -26,7 +35,7 @@ Counterpoint is the source of truth. On each sync, the mapped Shopify metafield 
 | Mapping table | USER_SHOPIFY_CUSTOM_FIELD_MAPPING | USER_SHOPIFY_CUSTOMER_CUSTOM_FIELD_MAPPING |
 | Overwrites |  The Shopify product value on the next sync | The Shopify customer value on each customer sync |
 
-## Column reference
+## Column Reference
 
 Each row in a mapping screen has six columns.
 
@@ -39,7 +48,7 @@ Each row in a mapping screen has six columns.
 | Lookup Key | TABLE_KEY | Blank for a direct mapping. For a lookup mapping, the column in the lookup table that is matched against the record's code. |
 | Lookup Value | REF_TABLE_COLUMN_NAME | Blank for a direct mapping. For a lookup mapping, the column in the lookup table whose value is sent to Shopify. |
 
-## Direct and lookup mappings
+## Direct and Lookup Mappings
 
 ### Direct mapping
 
