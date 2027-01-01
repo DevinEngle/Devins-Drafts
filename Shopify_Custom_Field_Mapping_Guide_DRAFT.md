@@ -89,7 +89,7 @@ Each row must have its own Shopify Custom Field name. Use a descriptive value wh
 
 A metafield must be defined in Shopify before Counterpoint can sync values to it. This applies to both items and customers.
 
-> **IMPORTANT: The type must be Single line text. No other type works with this feature.**
+**IMPORTANT: The type must be Single line text. No other type works with this feature.**
 
 1. In Shopify, go to Settings, then Metafields and metaobjects, and then select Products (for items) or Customers (for customers).
 2. Create a new metafield definition.
